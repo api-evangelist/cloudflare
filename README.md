@@ -64,7 +64,7 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Cloudflare is a global network designed to make everything you connect to the Internet secure, private, fast, and reliable.
+Cloudflare is a connectivity cloud company whose global network makes everything connected to the Internet secure, private, fast, and reliable. It offers CDN, DNS, DDoS protection, WAF, and Zero Trust (Cloudflare One) security services alongside a developer platform for building on its edge, including Workers serverless compute, KV, R2 object storage, D1, Durable Objects, Workers AI, and AI Gateway, all managed through the Cloudflare REST API at api.cloudflare.com, a GraphQL Analytics API, SDKs, Terraform, the Wrangler CLI, and remote MCP servers for AI agents.
 
 **Areas:** AI Gateway · API Gateway · Artificial Intelligence · CDN · Cloud · Containers · DDoS Protection · DNS · Edge · Edge Computing · Object Storage · Platform
 
@@ -72,9 +72,8 @@ Cloudflare is a global network designed to make everything you connect to the In
 
 Everything profiled for Cloudflare is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/cloudflare/](https://apis.io/providers/cloudflare/)** — or go straight to one of the APIs or properties below.
 
-### APIs (651)
+### APIs (674)
 
-- [Cloudflare Workers AI Clef Decision Models API](https://apis.io/apis/cloudflare/cloudflare-workers-ai-clef-decision-api/) — Workers AI REST endpoints for Cloudflare's Clef and Clef Flash decision models (@cf/cloudflare/clef, @cf/cloudflare/clef-flash), which answer typed noul,…
 - [Cloudflare Load Balancing API](https://apis.io/apis/cloudflare/cloudflare-load-balancing-api/) — The Cloudflare Load Balancing API enables developers to distribute traffic across endpoints to reduce strain and latency. It provides endpoints for managing…
 - [Cloudflare WAF API](https://apis.io/apis/cloudflare/cloudflare-waf-api/) — The Cloudflare Web Application Firewall API checks incoming web and API requests and filters undesired traffic using rulesets. It supports managed rules,…
 - [Cloudflare GraphQL Analytics API](https://apis.io/apis/cloudflare/cloudflare-graphql-analytics-api/) — The Cloudflare GraphQL Analytics API provides flexible access to analytics data across Cloudflare products including HTTP requests, firewall events, and…
@@ -108,47 +107,25 @@ Everything profiled for Cloudflare is published on APIs.io rather than in this r
 - [Cloudflare Accounts API](https://apis.io/apis/cloudflare/cloudflare-accounts-api/) — The Accounts API from Cloudflare — 441 operation(s) for accounts.
 - [Cloudflare AI Inference API](https://apis.io/apis/cloudflare/cloudflare-ai-inference-api/) — Execute AI models for text generation, embeddings, image classification, and other machine learning tasks.
 - [Cloudflare Buckets API](https://apis.io/apis/cloudflare/cloudflare-buckets-api/) — Create, list, and delete R2 storage buckets.
-- [Cloudflare Bulk Operations API](https://apis.io/apis/cloudflare/cloudflare-bulk-operations-api/) — Write, read, and delete multiple key-value pairs in a single request.
 - [Cloudflare Certificates API](https://apis.io/apis/cloudflare/cloudflare-certificates-api/) — The Certificates API from Cloudflare — 2 operation(s) for certificates.
 - [Cloudflare Configuration API](https://apis.io/apis/cloudflare/cloudflare-configuration-api/) — Configure bucket settings including CORS, lifecycle rules, and public access.
 - [Cloudflare Configurations API](https://apis.io/apis/cloudflare/cloudflare-configurations-api/) — Create, list, update, and delete Hyperdrive configurations that connect Workers to databases.
-- [Cloudflare Consumers API](https://apis.io/apis/cloudflare/cloudflare-consumers-api/) — Manage consumers that process messages from queues.
-- [Cloudflare Databases API](https://apis.io/apis/cloudflare/cloudflare-databases-api/) — Create, list, update, and delete D1 serverless SQL databases.
-- [Cloudflare Deployments API](https://apis.io/apis/cloudflare/cloudflare-deployments-api/) — Create, list, and manage deployments for Pages projects.
-- [Cloudflare Direct Uploads API](https://apis.io/apis/cloudflare/cloudflare-direct-uploads-api/) — Create one-time upload URLs for client-side image uploads.
 - [Cloudflare DNS Analytics API](https://apis.io/apis/cloudflare/cloudflare-dns-analytics-api/) — Access DNS query analytics for a zone with aggregated and time-grouped metrics.
-- [Cloudflare DNS Batch Operations API](https://apis.io/apis/cloudflare/cloudflare-dns-batch-operations-api/) — Execute multiple DNS record operations in a single API call.
-- [Cloudflare DNS Record Import/Export API](https://apis.io/apis/cloudflare/cloudflare-dns-record-import-export-api/) — Import and export DNS records using BIND zone file format.
-- [Cloudflare DNS Record Scanning API](https://apis.io/apis/cloudflare/cloudflare-dns-record-scanning-api/) — Scan for common DNS records on a domain and review discovered records.
-- [Cloudflare DNS Records API](https://apis.io/apis/cloudflare/cloudflare-dns-records-api/) — Manage DNS records for a zone including A, AAAA, CNAME, MX, TXT, SRV, and other record types.
 - [Cloudflare DNSSEC API](https://apis.io/apis/cloudflare/cloudflare-dnssec-api/) — Manage DNSSEC settings for a zone to protect against DNS spoofing.
 - [Cloudflare Domains API](https://apis.io/apis/cloudflare/cloudflare-domains-api/) — Attach and detach custom domains to Worker scripts.
 - [Cloudflare Gateways API](https://apis.io/apis/cloudflare/cloudflare-gateways-api/) — Create, list, update, and delete AI Gateway instances.
 - [Cloudflare Images API](https://apis.io/apis/cloudflare/cloudflare-images-api/) — Upload, list, update, and delete image assets.
-- [Cloudflare Import/Export API](https://apis.io/apis/cloudflare/cloudflare-import-export-api/) — Import SQL into and export SQL from D1 databases.
 - [Cloudflare Indexes API](https://apis.io/apis/cloudflare/cloudflare-indexes-api/) — Create, list, update, and delete vector indexes.
-- [Cloudflare Key-Value Pairs API](https://apis.io/apis/cloudflare/cloudflare-key-value-pairs-api/) — Read, write, and delete individual key-value pairs.
 - [Cloudflare Keys API](https://apis.io/apis/cloudflare/cloudflare-keys-api/) — List and manage keys within a namespace.
 - [Cloudflare Live Inputs API](https://apis.io/apis/cloudflare/cloudflare-live-inputs-api/) — Manage live streaming inputs for RTMPS and SRT ingestion.
 - [Cloudflare Logs API](https://apis.io/apis/cloudflare/cloudflare-logs-api/) — Access request logs and analytics for AI Gateway traffic.
 - [Cloudflare Memberships API](https://apis.io/apis/cloudflare/cloudflare-memberships-api/) — The Memberships API from Cloudflare — 2 operation(s) for memberships.
-- [Cloudflare Messages API](https://apis.io/apis/cloudflare/cloudflare-messages-api/) — Send, pull, and acknowledge messages.
-- [Cloudflare Metadata API](https://apis.io/apis/cloudflare/cloudflare-metadata-api/) — Read metadata associated with keys.
 - [Cloudflare Namespaces API](https://apis.io/apis/cloudflare/cloudflare-namespaces-api/) — Manage Durable Object namespaces that group related object instances.
-- [Cloudflare Objects API](https://apis.io/apis/cloudflare/cloudflare-objects-api/) — List and manage individual Durable Object instances within a namespace.
 - [Cloudflare OpenAI Compatible API](https://apis.io/apis/cloudflare/cloudflare-openai-compatible-api/) — OpenAI-compatible endpoints for chat completions, text completions, embeddings, and responses.
 - [Cloudflare Organizations API](https://apis.io/apis/cloudflare/cloudflare-organizations-api/) — The Organizations API from Cloudflare — 1 operation(s) for organizations.
-- [Cloudflare Purge API](https://apis.io/apis/cloudflare/cloudflare-purge-api/) — Purge all messages from a queue.
-- [Cloudflare Queries API](https://apis.io/apis/cloudflare/cloudflare-queries-api/) — Execute SQL queries against D1 databases.
-- [Cloudflare Queues API](https://apis.io/apis/cloudflare/cloudflare-queues-api/) — Create, list, update, and delete message queues.
 - [Cloudflare Radar API](https://apis.io/apis/cloudflare/cloudflare-radar-api/) — The Radar API from Cloudflare — 169 operation(s) for radar.
-- [Cloudflare Routes API](https://apis.io/apis/cloudflare/cloudflare-routes-api/) — Map URL patterns to Worker scripts within a zone.
-- [Cloudflare Scripts API](https://apis.io/apis/cloudflare/cloudflare-scripts-api/) — Upload, download, and manage Worker scripts by name.
-- [Cloudflare Secrets API](https://apis.io/apis/cloudflare/cloudflare-secrets-api/) — Manage encrypted environment variables for Worker scripts.
 - [Cloudflare Signing Keys API](https://apis.io/apis/cloudflare/cloudflare-signing-keys-api/) — Manage signing keys for signed video URLs.
-- [Cloudflare Time Travel API](https://apis.io/apis/cloudflare/cloudflare-time-travel-api/) — Browse and restore D1 databases to previous points in time.
 - [Cloudflare User API](https://apis.io/apis/cloudflare/cloudflare-user-api/) — The User API from Cloudflare — 28 operation(s) for user.
-- [Cloudflare Variants API](https://apis.io/apis/cloudflare/cloudflare-variants-api/) — Manage image variants that define transformation presets.
 - [Cloudflare Vectors API](https://apis.io/apis/cloudflare/cloudflare-vectors-api/) — Insert, upsert, query, get, and delete vectors within an index.
 - [Cloudflare Verification API](https://apis.io/apis/cloudflare/cloudflare-verification-api/) — Verify Turnstile challenge tokens on the server side.
 - [Cloudflare Versions API](https://apis.io/apis/cloudflare/cloudflare-versions-api/) — Manage immutable snapshots of Worker code and configuration.
@@ -238,9 +215,7 @@ Everything profiled for Cloudflare is published on APIs.io rather than in this r
 - [Cloudflare Apps API](https://apis.io/apis/cloudflare/cloudflare-apps-api/) — The Apps API from Cloudflare — 4 operation(s) for apps.
 - [Cloudflare Argo Analytics for Geolocation API](https://apis.io/apis/cloudflare/cloudflare-argo-analytics-for-geolocation-api/) — The Argo Analytics for Geolocation API from Cloudflare — 1 operation(s) for argo analytics for geolocation.
 - [Cloudflare Argo Analytics for Zone API](https://apis.io/apis/cloudflare/cloudflare-argo-analytics-for-zone-api/) — The Argo Analytics for Zone API from Cloudflare — 1 operation(s) for argo analytics for zone.
-- [Cloudflare Argo Smart Routing API](https://apis.io/apis/cloudflare/cloudflare-argo-smart-routing-api/) — The Argo Smart Routing API from Cloudflare — 3 operation(s) for argo smart routing.
 - [Cloudflare ART Analytics API](https://apis.io/apis/cloudflare/cloudflare-art-analytics-api/) — The ART Analytics API from Cloudflare — 3 operation(s) for art analytics.
-- [Cloudflare Artifacts API](https://apis.io/apis/cloudflare/cloudflare-artifacts-api/) — The Artifacts API from Cloudflare — 15 operation(s) for artifacts.
 - [Cloudflare ASN Intelligence API](https://apis.io/apis/cloudflare/cloudflare-asn-intelligence-api/) — The ASN Intelligence API from Cloudflare — 2 operation(s) for asn intelligence.
 - [Cloudflare Attacker API](https://apis.io/apis/cloudflare/cloudflare-attacker-api/) — The Attacker API from Cloudflare — 1 operation(s) for attacker.
 - [Cloudflare Audit Logs API](https://apis.io/apis/cloudflare/cloudflare-audit-logs-api/) — The Audit Logs API from Cloudflare — 7 operation(s) for audit logs.
@@ -351,7 +326,6 @@ Everything profiled for Cloudflare is published on APIs.io rather than in this r
 - [Cloudflare Domain History API](https://apis.io/apis/cloudflare/cloudflare-domain-history-api/) — The Domain History API from Cloudflare — 1 operation(s) for domain history.
 - [Cloudflare Domain Intelligence API](https://apis.io/apis/cloudflare/cloudflare-domain-intelligence-api/) — The Domain Intelligence API from Cloudflare — 2 operation(s) for domain intelligence.
 - [Cloudflare Domain Search API](https://apis.io/apis/cloudflare/cloudflare-domain-search-api/) — The domain_search API from Cloudflare — 8 operation(s) for domain_search.
-- [Cloudflare Dos Flowtrackd API Other API](https://apis.io/apis/cloudflare/cloudflare-dos-flowtrackd-api-other-api/) — The dos-flowtrackd-api_other API from Cloudflare — 16 operation(s) for dos-flowtrackd-api_other.
 - [Cloudflare Durable Objects Namespace API](https://apis.io/apis/cloudflare/cloudflare-durable-objects-namespace-api/) — The Durable Objects Namespace API from Cloudflare — 3 operation(s) for durable objects namespace.
 - [Cloudflare Email Auth API](https://apis.io/apis/cloudflare/cloudflare-email-auth-api/) — The Email Auth API from Cloudflare — 2 operation(s) for email auth.
 - [Cloudflare Email Routing destination addresses API](https://apis.io/apis/cloudflare/cloudflare-email-routing-destination-addresses-api/) — The Email Routing destination addresses API from Cloudflare — 2 operation(s) for email routing destination addresses.
@@ -559,7 +533,6 @@ Everything profiled for Cloudflare is published on APIs.io rather than in this r
 - [Cloudflare Realtime TURN Keys API](https://apis.io/apis/cloudflare/cloudflare-realtime-turn-keys-api/) — The Realtime TURN Keys API from Cloudflare — 2 operation(s) for realtime turn keys.
 - [Cloudflare Recordings API](https://apis.io/apis/cloudflare/cloudflare-recordings-api/) — The Recordings API from Cloudflare — 4 operation(s) for recordings.
 - [Cloudflare Regions API](https://apis.io/apis/cloudflare/cloudflare-regions-api/) — The Regions API from Cloudflare — 2 operation(s) for regions.
-- [Cloudflare Registrar Domains API](https://apis.io/apis/cloudflare/cloudflare-registrar-domains-api/) — The Registrar Domains API from Cloudflare — 2 operation(s) for registrar domains.
 - [Cloudflare Registrar Registration API](https://apis.io/apis/cloudflare/cloudflare-registrar-registration-api/) — The Registrar Registration API from Cloudflare — 8 operation(s) for registrar registration.
 - [Cloudflare Registrar Transfer API](https://apis.io/apis/cloudflare/cloudflare-registrar-transfer-api/) — The Registrar Transfer API from Cloudflare — 2 operation(s) for registrar transfer.
 - [Cloudflare Registrations API](https://apis.io/apis/cloudflare/cloudflare-registrations-api/) — The Registrations API from Cloudflare — 4 operation(s) for registrations.
@@ -587,7 +560,6 @@ Everything profiled for Cloudflare is published on APIs.io rather than in this r
 - [Cloudflare Secondary DNS (Primary Zone) API](https://apis.io/apis/cloudflare/cloudflare-secondary-dns-primary-zone-api/) — The Secondary DNS (Primary Zone) API from Cloudflare — 5 operation(s) for secondary dns (primary zone).
 - [Cloudflare Secondary DNS (Secondary Zone) API](https://apis.io/apis/cloudflare/cloudflare-secondary-dns-secondary-zone-api/) — The Secondary DNS (Secondary Zone) API from Cloudflare — 2 operation(s) for secondary dns (secondary zone).
 - [Cloudflare Secondary DNS (TSIG) API](https://apis.io/apis/cloudflare/cloudflare-secondary-dns-tsig-api/) — The Secondary DNS (TSIG) API from Cloudflare — 2 operation(s) for secondary dns (tsig).
-- [Cloudflare Secrets Store API](https://apis.io/apis/cloudflare/cloudflare-secrets-store-api/) — The Secrets Store API from Cloudflare — 6 operation(s) for secrets store.
 - [Cloudflare Security Center Audit Log API](https://apis.io/apis/cloudflare/cloudflare-security-center-audit-log-api/) — The Security Center Audit Log API from Cloudflare — 4 operation(s) for security center audit log.
 - [Cloudflare Security Center Insights API](https://apis.io/apis/cloudflare/cloudflare-security-center-insights-api/) — The Security Center Insights API from Cloudflare — 22 operation(s) for security center insights.
 - [Cloudflare Security Center Partners API](https://apis.io/apis/cloudflare/cloudflare-security-center-partners-api/) — The Security Center Partners API from Cloudflare — 4 operation(s) for security center partners.
@@ -628,7 +600,6 @@ Everything profiled for Cloudflare is published on APIs.io rather than in this r
 - [Cloudflare Token Validation Token Rules API](https://apis.io/apis/cloudflare/cloudflare-token-validation-token-rules-api/) — The Token Validation Token Rules API from Cloudflare — 4 operation(s) for token validation token rules.
 - [Cloudflare Total TLS API](https://apis.io/apis/cloudflare/cloudflare-total-tls-api/) — The Total TLS API from Cloudflare — 1 operation(s) for total tls.
 - [Cloudflare Triggers API](https://apis.io/apis/cloudflare/cloudflare-triggers-api/) — The Triggers API from Cloudflare — 4 operation(s) for triggers.
-- [Cloudflare Tseng Abuse Complaint Processor Other API](https://apis.io/apis/cloudflare/cloudflare-tseng-abuse-complaint-processor-other-api/) — The tseng-abuse-complaint-processor_other API from Cloudflare — 9 operation(s) for tseng-abuse-complaint-processor_other.
 - [Cloudflare Tunnel Routing API](https://apis.io/apis/cloudflare/cloudflare-tunnel-routing-api/) — The Tunnel Routing API from Cloudflare — 4 operation(s) for tunnel routing.
 - [Cloudflare Tunnel Virtual Network API](https://apis.io/apis/cloudflare/cloudflare-tunnel-virtual-network-api/) — The Tunnel Virtual Network API from Cloudflare — 2 operation(s) for tunnel virtual network.
 - [Cloudflare Turnstile API](https://apis.io/apis/cloudflare/cloudflare-turnstile-api/) — The Turnstile API from Cloudflare — 3 operation(s) for turnstile.
@@ -656,10 +627,7 @@ Everything profiled for Cloudflare is published on APIs.io rather than in this r
 - [Cloudflare WAF packages API](https://apis.io/apis/cloudflare/cloudflare-waf-packages-api/) — The WAF packages API from Cloudflare — 2 operation(s) for waf packages.
 - [Cloudflare WAF rule groups API](https://apis.io/apis/cloudflare/cloudflare-waf-rule-groups-api/) — The WAF rule groups API from Cloudflare — 2 operation(s) for waf rule groups.
 - [Cloudflare WAF rules API](https://apis.io/apis/cloudflare/cloudflare-waf-rules-api/) — The WAF rules API from Cloudflare — 2 operation(s) for waf rules.
-- [Cloudflare Waiting Room API](https://apis.io/apis/cloudflare/cloudflare-waiting-room-api/) — The Waiting Room API from Cloudflare — 11 operation(s) for waiting room.
 - [Cloudflare WARP Change Events API](https://apis.io/apis/cloudflare/cloudflare-warp-change-events-api/) — The WARP Change Events API from Cloudflare — 1 operation(s) for warp change events.
-- [Cloudflare Warp Teams Device API Other API](https://apis.io/apis/cloudflare/cloudflare-warp-teams-device-api-other-api/) — The warp-teams-device-api_other API from Cloudflare — 1 operation(s) for warp-teams-device-api_other.
-- [Cloudflare Web Analytics API](https://apis.io/apis/cloudflare/cloudflare-web-analytics-api/) — The Web Analytics API from Cloudflare — 10 operation(s) for web analytics.
 - [Cloudflare Web3 Hostname API](https://apis.io/apis/cloudflare/cloudflare-web3-hostname-api/) — The Web3 Hostname API from Cloudflare — 5 operation(s) for web3 hostname.
 - [Cloudflare WHOIS Record API](https://apis.io/apis/cloudflare/cloudflare-whois-record-api/) — The WHOIS Record API from Cloudflare — 1 operation(s) for whois record.
 - [Cloudflare Worker Cron Trigger API](https://apis.io/apis/cloudflare/cloudflare-worker-cron-trigger-api/) — The Worker Cron Trigger API from Cloudflare — 1 operation(s) for worker cron trigger.
@@ -673,13 +641,8 @@ Everything profiled for Cloudflare is published on APIs.io rather than in this r
 - [Cloudflare Workers Account Settings API](https://apis.io/apis/cloudflare/cloudflare-workers-account-settings-api/) — The Workers Account Settings API from Cloudflare — 1 operation(s) for workers account settings.
 - [Cloudflare Workers AI API](https://apis.io/apis/cloudflare/cloudflare-workers-ai-api/) — The Workers AI API from Cloudflare — 8 operation(s) for workers ai.
 - [Cloudflare Workers AI Finetune API](https://apis.io/apis/cloudflare/cloudflare-workers-ai-finetune-api/) — The Workers AI Finetune API from Cloudflare — 4 operation(s) for workers ai finetune.
-- [Cloudflare Workers for Platforms API](https://apis.io/apis/cloudflare/cloudflare-workers-for-platforms-api/) — The Workers for Platforms API from Cloudflare — 13 operation(s) for workers for platforms.
-- [Cloudflare Workers K2 Other API](https://apis.io/apis/cloudflare/cloudflare-workers-k2-other-api/) — The workers_k2_other API from Cloudflare — 3 operation(s) for workers_k2_other.
 - [Cloudflare Workers KV Namespace API](https://apis.io/apis/cloudflare/cloudflare-workers-kv-namespace-api/) — The Workers KV Namespace API from Cloudflare — 8 operation(s) for workers kv namespace.
-- [Cloudflare Workers Pipelines Other API](https://apis.io/apis/cloudflare/cloudflare-workers-pipelines-other-api/) — The workers_pipelines_other API from Cloudflare — 9 operation(s) for workers_pipelines_other.
 - [Cloudflare Workers Smart Placement API](https://apis.io/apis/cloudflare/cloudflare-workers-smart-placement-api/) — The Workers Smart Placement API from Cloudflare — 1 operation(s) for workers smart placement.
-- [Cloudflare Workflows API](https://apis.io/apis/cloudflare/cloudflare-workflows-api/) — The Workflows API from Cloudflare — 19 operation(s) for workflows.
-- [Cloudflare Zaraz API](https://apis.io/apis/cloudflare/cloudflare-zaraz-api/) — The Zaraz API from Cloudflare — 7 operation(s) for zaraz.
 - [Cloudflare Zero Trust accounts API](https://apis.io/apis/cloudflare/cloudflare-zero-trust-accounts-api/) — The Zero Trust accounts API from Cloudflare — 6 operation(s) for zero trust accounts.
 - [Cloudflare Zero Trust applications review status API](https://apis.io/apis/cloudflare/cloudflare-zero-trust-applications-review-status-api/) — The Zero Trust applications review status API from Cloudflare — 1 operation(s) for zero trust applications review status.
 - [Cloudflare Zero Trust certificates API](https://apis.io/apis/cloudflare/cloudflare-zero-trust-certificates-api/) — The Zero Trust certificates API from Cloudflare — 4 operation(s) for zero trust certificates.
@@ -724,7 +687,67 @@ Everything profiled for Cloudflare is published on APIs.io rather than in this r
 - [Cloudflare Zone Settings API](https://apis.io/apis/cloudflare/cloudflare-zone-settings-api/) — The Zone Settings API from Cloudflare — 14 operation(s) for zone settings.
 - [Cloudflare Zone Snippets API](https://apis.io/apis/cloudflare/cloudflare-zone-snippets-api/) — The Zone Snippets API from Cloudflare — 4 operation(s) for zone snippets.
 - [Cloudflare Zone Subscription API](https://apis.io/apis/cloudflare/cloudflare-zone-subscription-api/) — The Zone Subscription API from Cloudflare — 2 operation(s) for zone subscription.
-- [Cloudflare Organization Members API](https://apis.io/apis/cloudflare/cloudflare-organization-members-api/) — The Organization Members API from Cloudflare — 3 operation(s) for organization members.
+- [Cloudflare AI Gateway Proxy](https://apis.io/apis/cloudflare/cloudflare-ai-gateway-proxy/) — The AI Gateway proxy endpoint accepts requests in each provider's native API format and forwards them through Cloudflare's edge with analytics, caching,…
+- [Cloudflare AI Gateway Unified REST API](https://apis.io/apis/cloudflare/cloudflare-ai-gateway-unified-api/) — Unified REST API launched May 21, 2026 that lets developers call any supported model through a single endpoint instead of formatting requests for each…
+- [AI Gateway MCP Server](https://apis.io/apis/cloudflare/ai-gateway-mcp/) — Cloudflare-hosted remote MCP server that exposes AI Gateway control-plane operations to MCP-compatible AI agents.
+- [Cloudflare AI Gateway Gateways API](https://apis.io/apis/cloudflare/cloudflare-ai-gateway-gateways-api/) — The Gateways API from Cloudflare AI Gateway — 2 operation(s) for gateways.
+- [Cloudflare AI Gateway Logs API](https://apis.io/apis/cloudflare/cloudflare-ai-gateway-logs-api/) — The Logs API from Cloudflare AI Gateway — 1 operation(s) for logs.
+- [Cloudflare Abuse Reports Other API](https://apis.io/apis/cloudflare/cloudflare-abuse-reports-other-api/) — The abuse-reports_other API from Cloudflare, for abuse-reports_other.
+- [Cloudflare Access identity provider diagnostics API](https://apis.io/apis/cloudflare/cloudflare-access-identity-provider-diagnostics-api/) — The Access identity provider diagnostics API from Cloudflare, for access identity provider diagnostics.
+- [Cloudflare Access user population users API](https://apis.io/apis/cloudflare/cloudflare-access-user-population-users-api/) — The Access user population users API from Cloudflare, for access user population users.
+- [Cloudflare Actions API](https://apis.io/apis/cloudflare/cloudflare-actions-api/) — The actions API from Cloudflare, for actions.
+- [Cloudflare Advanced Ddos Protection Other API](https://apis.io/apis/cloudflare/cloudflare-advanced-ddos-protection-other-api/) — The advanced-ddos-protection_other API from Cloudflare, for advanced-ddos-protection_other.
+- [Cloudflare AI Gateway Model Aliases API](https://apis.io/apis/cloudflare/cloudflare-ai-gateway-model-aliases-api/) — The AI Gateway Model Aliases API from Cloudflare, for ai gateway model aliases.
+- [Cloudflare AI Gateway Policies API](https://apis.io/apis/cloudflare/cloudflare-ai-gateway-policies-api/) — The AI Gateway Policies API from Cloudflare, for ai gateway policies.
+- [Cloudflare AI Gateway Policy Drafts API](https://apis.io/apis/cloudflare/cloudflare-ai-gateway-policy-drafts-api/) — The AI Gateway Policy Drafts API from Cloudflare, for ai gateway policy drafts.
+- [Cloudflare AI Model Catalog API](https://apis.io/apis/cloudflare/cloudflare-ai-model-catalog-api/) — The AI Model Catalog API from Cloudflare, for ai model catalog.
+- [Cloudflare API Versioning API](https://apis.io/apis/cloudflare/cloudflare-api-versioning-api/) — The API Versioning API from Cloudflare, for api versioning.
+- [Cloudflare Asset Schemas API](https://apis.io/apis/cloudflare/cloudflare-asset-schemas-api/) — The asset_schemas API from Cloudflare, for asset_schemas.
+- [Cloudflare Cloudflare Images Config API](https://apis.io/apis/cloudflare/cloudflare-cloudflare-images-config-api/) — The Cloudflare Images Config API from Cloudflare, for cloudflare images config.
+- [Cloudflare Cloudflare K2 Other API](https://apis.io/apis/cloudflare/cloudflare-cloudflare-k2-other-api/) — The cloudflare-k2_other API from Cloudflare, for cloudflare-k2_other.
+- [Cloudflare Cloudflare Pipelines Other API](https://apis.io/apis/cloudflare/cloudflare-cloudflare-pipelines-other-api/) — The cloudflare-pipelines_other API from Cloudflare, for cloudflare-pipelines_other.
+- [Cloudflare Cloudflare Tunnel Hostname API](https://apis.io/apis/cloudflare/cloudflare-cloudflare-tunnel-hostname-api/) — The Cloudflare Tunnel Hostname API from Cloudflare, for cloudflare tunnel hostname.
+- [Cloudflare CWS Basic Auth Credentials API](https://apis.io/apis/cloudflare/cloudflare-cws-basic-auth-credentials-api/) — The CWS Basic Auth Credentials API from Cloudflare, for cws basic auth credentials.
+- [Cloudflare CWS Categories API](https://apis.io/apis/cloudflare/cloudflare-cws-categories-api/) — The CWS Categories API from Cloudflare, for cws categories.
+- [Cloudflare CWS Deployments API](https://apis.io/apis/cloudflare/cloudflare-cws-deployments-api/) — The CWS Deployments API from Cloudflare, for cws deployments.
+- [Cloudflare CWS Domain ACLs API](https://apis.io/apis/cloudflare/cloudflare-cws-domain-acls-api/) — The CWS Domain ACLs API from Cloudflare, for cws domain acls.
+- [Cloudflare CWS Filter Schema API](https://apis.io/apis/cloudflare/cloudflare-cws-filter-schema-api/) — The CWS Filter Schema API from Cloudflare, for cws filter schema.
+- [Cloudflare CWS Policies API](https://apis.io/apis/cloudflare/cloudflare-cws-policies-api/) — The CWS Policies API from Cloudflare, for cws policies.
+- [Cloudflare CWS Policy Sets API](https://apis.io/apis/cloudflare/cloudflare-cws-policy-sets-api/) — The CWS Policy Sets API from Cloudflare, for cws policy sets.
+- [Cloudflare CWS Rego Metadata API](https://apis.io/apis/cloudflare/cloudflare-cws-rego-metadata-api/) — The CWS Rego Metadata API from Cloudflare, for cws rego metadata.
+- [Cloudflare CWS Rego Modules API](https://apis.io/apis/cloudflare/cloudflare-cws-rego-modules-api/) — The CWS Rego Modules API from Cloudflare, for cws rego modules.
+- [Cloudflare CWS Tenant Structures API](https://apis.io/apis/cloudflare/cloudflare-cws-tenant-structures-api/) — The CWS Tenant Structures API from Cloudflare, for cws tenant structures.
+- [Cloudflare CWS Workloads API](https://apis.io/apis/cloudflare/cloudflare-cws-workloads-api/) — The CWS Workloads API from Cloudflare, for cws workloads.
+- [Cloudflare Decision Models API](https://apis.io/apis/cloudflare/cloudflare-decision-models-api/) — The Decision Models API from Cloudflare, for decision models.
+- [Cloudflare DEX Notifications API](https://apis.io/apis/cloudflare/cloudflare-dex-notifications-api/) — The DEX Notifications API from Cloudflare, for dex notifications.
+- [Cloudflare DLP Validators API](https://apis.io/apis/cloudflare/cloudflare-dlp-validators-api/) — The DLP Validators API from Cloudflare, for dlp validators.
+- [Cloudflare Dns API](https://apis.io/apis/cloudflare/cloudflare-dns-api/) — The Dns API from Cloudflare, for dns.
+- [Cloudflare OHTTP Gateway API](https://apis.io/apis/cloudflare/cloudflare-ohttp-gateway-api/) — The OHTTP Gateway API from Cloudflare, for ohttp gateway.
+- [Cloudflare Organization Policies API](https://apis.io/apis/cloudflare/cloudflare-organization-policies-api/) — The Organization Policies API from Cloudflare, for organization policies.
+- [Cloudflare Pages Deploy Hooks API](https://apis.io/apis/cloudflare/cloudflare-pages-deploy-hooks-api/) — The Pages Deploy Hooks API from Cloudflare, for pages deploy hooks.
+- [Cloudflare Payload logging keys for a zone API](https://apis.io/apis/cloudflare/cloudflare-payload-logging-keys-for-a-zone-api/) — The Payload logging keys for a zone API from Cloudflare, for payload logging keys for a zone.
+- [Cloudflare Payload logging keys for an account API](https://apis.io/apis/cloudflare/cloudflare-payload-logging-keys-for-an-account-api/) — The Payload logging keys for an account API from Cloudflare, for payload logging keys for an account.
+- [Cloudflare Posture API](https://apis.io/apis/cloudflare/cloudflare-posture-api/) — The Posture API from Cloudflare, for posture.
+- [Cloudflare Ppu Billing API](https://apis.io/apis/cloudflare/cloudflare-ppu-billing-api/) — The ppu_billing API from Cloudflare, for ppu_billing.
+- [Cloudflare Ppu Deals API](https://apis.io/apis/cloudflare/cloudflare-ppu-deals-api/) — The ppu_deals API from Cloudflare, for ppu_deals.
+- [Cloudflare Ppu Enabled Publishers API](https://apis.io/apis/cloudflare/cloudflare-ppu-enabled-publishers-api/) — The ppu_enabled_publishers API from Cloudflare, for ppu_enabled_publishers.
+- [Cloudflare Radar CVEs API](https://apis.io/apis/cloudflare/cloudflare-radar-cves-api/) — The Radar CVEs API from Cloudflare, for radar cves.
+- [Cloudflare Radar Zero Wire API](https://apis.io/apis/cloudflare/cloudflare-radar-zero-wire-api/) — The Radar Zero Wire API from Cloudflare, for radar zero wire.
+- [Cloudflare Snapshots API](https://apis.io/apis/cloudflare/cloudflare-snapshots-api/) — The Snapshots API from Cloudflare, for snapshots.
+- [Cloudflare Spend Policies API](https://apis.io/apis/cloudflare/cloudflare-spend-policies-api/) — The Spend Policies API from Cloudflare, for spend policies.
+- [Cloudflare Stream Other API](https://apis.io/apis/cloudflare/cloudflare-stream-other-api/) — The stream_other API from Cloudflare, for stream_other.
+- [Cloudflare Teams Devices Other API](https://apis.io/apis/cloudflare/cloudflare-teams-devices-other-api/) — The teams-devices_other API from Cloudflare, for teams-devices_other.
+- [Cloudflare Threat Intelligence API](https://apis.io/apis/cloudflare/cloudflare-threat-intelligence-api/) — The Threat Intelligence API from Cloudflare, for threat intelligence.
+- [Cloudflare Tokens API](https://apis.io/apis/cloudflare/cloudflare-tokens-api/) — The Tokens API from Cloudflare, for tokens.
+- [Cloudflare Wallets API](https://apis.io/apis/cloudflare/cloudflare-wallets-api/) — The Wallets API from Cloudflare, for wallets.
+- [Cloudflare Watermarks API](https://apis.io/apis/cloudflare/cloudflare-watermarks-api/) — The Watermarks API from Cloudflare, for watermarks.
+- [Cloudflare Worker Profiling API](https://apis.io/apis/cloudflare/cloudflare-worker-profiling-api/) — The Worker Profiling API from Cloudflare, for worker profiling.
+- [Cloudflare Workers AI Anthropic Compatible API](https://apis.io/apis/cloudflare/cloudflare-workers-ai-anthropic-compatible-api/) — The Workers AI Anthropic Compatible API from Cloudflare, for workers ai anthropic compatible.
+- [Cloudflare Workers AI OpenAI Compatible API](https://apis.io/apis/cloudflare/cloudflare-workers-ai-openai-compatible-api/) — The Workers AI OpenAI Compatible API from Cloudflare, for workers ai openai compatible.
+- [Cloudflare Zero Trust Account Region API](https://apis.io/apis/cloudflare/cloudflare-zero-trust-account-region-api/) — The Zero Trust Account Region API from Cloudflare, for zero trust account region.
+- [Cloudflare Zero Trust Gateway profiles API](https://apis.io/apis/cloudflare/cloudflare-zero-trust-gateway-profiles-api/) — The Zero Trust Gateway profiles API from Cloudflare, for zero trust gateway profiles.
+- [Cloudflare Objects API](https://apis.io/apis/cloudflare/cloudflare-objects-api/) — List and manage individual Durable Object instances within a namespace.
+- [Cloudflare Organization Members API](https://apis.io/apis/cloudflare/cloudflare-organization-members-api/) — The Organization Members API from Cloudflare, for organization members.
 
 ### Published properties
 
@@ -819,36 +842,36 @@ Which operations an agent can call, which act, and which need a human in the loo
 
 - [Cloudflare Agentic Access](https://apis.io/agentic-access/cloudflare/cloudflare-agentic-access/)
 
-#### JSON Schema (159)
+#### JSON Schema (277)
 
 The data models the API reads and writes.
 
 - [aaa_audit_logs_response_collection](https://apis.io/schemas/cloudflare/cloudflare-aaa-audit-logs-response-collection/)
 - [aaa_filters](https://apis.io/schemas/cloudflare/cloudflare-aaa-filters/)
-- [Cloudflare Account](https://apis.io/schemas/cloudflare/cloudflare-account/)
-- [addressing_api-response-single](https://apis.io/schemas/cloudflare/cloudflare-addressing-api-response-single/)
-- [addressing_ips](https://apis.io/schemas/cloudflare/cloudflare-addressing-ips/)
-- [addressing_ips_jdcloud](https://apis.io/schemas/cloudflare/cloudflare-addressing-ips-jdcloud/)
-- [Gateway](https://apis.io/schemas/cloudflare/cloudflare-ai-gateway-gateway/)
-- [GatewayInput](https://apis.io/schemas/cloudflare/cloudflare-ai-gateway-gateway-input/)
-- [GatewayListResponse](https://apis.io/schemas/cloudflare/cloudflare-ai-gateway-gateway-list-response/)
-- [GatewayResponse](https://apis.io/schemas/cloudflare/cloudflare-ai-gateway-gateway-response/)
-- [AiRunRequest](https://apis.io/schemas/cloudflare/cloudflare-ai-run-request/)
-- [AiRunResponse](https://apis.io/schemas/cloudflare/cloudflare-ai-run-response/)
-- [bill-subs-api_subscription-v2](https://apis.io/schemas/cloudflare/cloudflare-bill-subs-api-subscription-v2/)
-- [BucketListResponse](https://apis.io/schemas/cloudflare/cloudflare-bucket-list-response/)
-- [BucketResponse](https://apis.io/schemas/cloudflare/cloudflare-bucket-response/)
-- [BulkOperationResponse](https://apis.io/schemas/cloudflare/cloudflare-bulk-operation-response/)
-- [ChatCompletionRequest](https://apis.io/schemas/cloudflare/cloudflare-chat-completion-request/)
-- [ChatCompletionResponse](https://apis.io/schemas/cloudflare/cloudflare-chat-completion-response/)
-- [ConfigInput](https://apis.io/schemas/cloudflare/cloudflare-config-input/)
-- [ConfigListResponse](https://apis.io/schemas/cloudflare/cloudflare-config-list-response/)
-- [ConfigResponse](https://apis.io/schemas/cloudflare/cloudflare-config-response/)
-- [ConsumerInput](https://apis.io/schemas/cloudflare/cloudflare-consumer-input/)
-- [D1Database](https://apis.io/schemas/cloudflare/cloudflare-d1-d1-database/)
-- [D1DatabaseListResponse](https://apis.io/schemas/cloudflare/cloudflare-d1-d1-database-list-response/)
-- [D1DatabaseResponse](https://apis.io/schemas/cloudflare/cloudflare-d1-d1-database-response/)
-- …and 134 more published on APIs.io
+- [access_app_policy_write_request](https://apis.io/schemas/cloudflare/cloudflare-access-app-policy-write-request/)
+- [access_app_request](https://apis.io/schemas/cloudflare/cloudflare-access-app-request/)
+- [access_app_response](https://apis.io/schemas/cloudflare/cloudflare-access-app-response/)
+- [access_associated_hostnames](https://apis.io/schemas/cloudflare/cloudflare-access-associated-hostnames/)
+- [access_certificate_set_list_response](https://apis.io/schemas/cloudflare/cloudflare-access-certificate-set-list-response/)
+- [access_certificate_set_response](https://apis.io/schemas/cloudflare/cloudflare-access-certificate-set-response/)
+- [access_client_secret_version](https://apis.io/schemas/cloudflare/cloudflare-access-client-secret-version/)
+- [access_create_response](https://apis.io/schemas/cloudflare/cloudflare-access-create-response/)
+- [access_custom_page](https://apis.io/schemas/cloudflare/cloudflare-access-custom-page/)
+- [access_custom_page_validate](https://apis.io/schemas/cloudflare/cloudflare-access-custom-page-validate/)
+- [access_duration](https://apis.io/schemas/cloudflare/cloudflare-access-duration/)
+- [access_enabled](https://apis.io/schemas/cloudflare/cloudflare-access-enabled/)
+- [access_exclude](https://apis.io/schemas/cloudflare/cloudflare-access-exclude/)
+- [access_id_response](https://apis.io/schemas/cloudflare/cloudflare-access-id-response/)
+- [access_id_response-2](https://apis.io/schemas/cloudflare/cloudflare-access-id-response-2/)
+- [access_id_response-3](https://apis.io/schemas/cloudflare/cloudflare-access-id-response-3/)
+- [access_id_response-4](https://apis.io/schemas/cloudflare/cloudflare-access-id-response-4/)
+- [access_identity-providers](https://apis.io/schemas/cloudflare/cloudflare-access-identity-providers/)
+- [access_idp_federation_grant_create_request](https://apis.io/schemas/cloudflare/cloudflare-access-idp-federation-grant-create-request/)
+- [access_idp_federation_grant_id_response](https://apis.io/schemas/cloudflare/cloudflare-access-idp-federation-grant-id-response/)
+- [access_idp_federation_grant_list_response](https://apis.io/schemas/cloudflare/cloudflare-access-idp-federation-grant-list-response/)
+- [access_idp_federation_grant_response](https://apis.io/schemas/cloudflare/cloudflare-access-idp-federation-grant-response/)
+- [access_include](https://apis.io/schemas/cloudflare/cloudflare-access-include/)
+- …and 252 more published on APIs.io
 
 #### JSON Structure (70)
 
@@ -971,36 +994,36 @@ Postman and Open Collection request collections.
 - [Open Cloudflare Hyperdrive](https://apis.io/collections/cloudflare/open-cloudflare-hyperdrive/)
 - …and 72 more published on APIs.io
 
-#### Overlays (53)
+#### Overlays (619)
 
 OpenAPI overlays, including conversational phrasing for each operation.
 
-- [Cloudflare Accounts Api Phrasing Overlay](https://apis.io/overlays/cloudflare/cloudflare-accounts-api-phrasing-overlay/)
-- [Cloudflare Ai Inference Api Phrasing Overlay](https://apis.io/overlays/cloudflare/cloudflare-ai-inference-api-phrasing-overlay/)
-- [Cloudflare Buckets Api Phrasing Overlay](https://apis.io/overlays/cloudflare/cloudflare-buckets-api-phrasing-overlay/)
-- [Cloudflare Bulk Operations Api Phrasing Overlay](https://apis.io/overlays/cloudflare/cloudflare-bulk-operations-api-phrasing-overlay/)
-- [Cloudflare Certificates Api Phrasing Overlay](https://apis.io/overlays/cloudflare/cloudflare-certificates-api-phrasing-overlay/)
-- [Cloudflare Configuration Api Phrasing Overlay](https://apis.io/overlays/cloudflare/cloudflare-configuration-api-phrasing-overlay/)
-- [Cloudflare Configurations Api Phrasing Overlay](https://apis.io/overlays/cloudflare/cloudflare-configurations-api-phrasing-overlay/)
-- [Cloudflare Consumers Api Phrasing Overlay](https://apis.io/overlays/cloudflare/cloudflare-consumers-api-phrasing-overlay/)
-- [Cloudflare Databases Api Phrasing Overlay](https://apis.io/overlays/cloudflare/cloudflare-databases-api-phrasing-overlay/)
-- [Cloudflare Deployments Api Phrasing Overlay](https://apis.io/overlays/cloudflare/cloudflare-deployments-api-phrasing-overlay/)
-- [Cloudflare Direct Uploads Api Phrasing Overlay](https://apis.io/overlays/cloudflare/cloudflare-direct-uploads-api-phrasing-overlay/)
-- [Cloudflare Dns Analytics Api Phrasing Overlay](https://apis.io/overlays/cloudflare/cloudflare-dns-analytics-api-phrasing-overlay/)
-- [Cloudflare Dns Batch Operations Api Phrasing Overlay](https://apis.io/overlays/cloudflare/cloudflare-dns-batch-operations-api-phrasing-overlay/)
-- [Cloudflare Dns Record Import Export Api Phrasing Overlay](https://apis.io/overlays/cloudflare/cloudflare-dns-record-import-export-api-phrasing-overlay/)
-- [Cloudflare Dns Record Scanning Api Phrasing Overlay](https://apis.io/overlays/cloudflare/cloudflare-dns-record-scanning-api-phrasing-overlay/)
-- [Cloudflare Dns Records Api Phrasing Overlay](https://apis.io/overlays/cloudflare/cloudflare-dns-records-api-phrasing-overlay/)
-- [Cloudflare Dnssec Api Phrasing Overlay](https://apis.io/overlays/cloudflare/cloudflare-dnssec-api-phrasing-overlay/)
-- [Cloudflare Domains Api Phrasing Overlay](https://apis.io/overlays/cloudflare/cloudflare-domains-api-phrasing-overlay/)
-- [Cloudflare Gateways Api Phrasing Overlay](https://apis.io/overlays/cloudflare/cloudflare-gateways-api-phrasing-overlay/)
-- [Cloudflare Images Api Phrasing Overlay](https://apis.io/overlays/cloudflare/cloudflare-images-api-phrasing-overlay/)
-- [Cloudflare Import Export Api Phrasing Overlay](https://apis.io/overlays/cloudflare/cloudflare-import-export-api-phrasing-overlay/)
-- [Cloudflare Indexes Api Phrasing Overlay](https://apis.io/overlays/cloudflare/cloudflare-indexes-api-phrasing-overlay/)
-- [Cloudflare Ips Api Phrasing Overlay](https://apis.io/overlays/cloudflare/cloudflare-ips-api-phrasing-overlay/)
-- [Cloudflare Key Value Pairs Api Phrasing Overlay](https://apis.io/overlays/cloudflare/cloudflare-key-value-pairs-api-phrasing-overlay/)
-- [Cloudflare Keys Api Phrasing Overlay](https://apis.io/overlays/cloudflare/cloudflare-keys-api-phrasing-overlay/)
-- …and 28 more published on APIs.io
+- [Cloudflare Access Application Scoped Policies Api Phrasing Overlay](https://apis.io/overlays/cloudflare/cloudflare-access-application-scoped-policies-api-phrasing-overlay/)
+- [Cloudflare Access Applications Api Phrasing Overlay](https://apis.io/overlays/cloudflare/cloudflare-access-applications-api-phrasing-overlay/)
+- [Cloudflare Access Authentication Logs Api Phrasing Overlay](https://apis.io/overlays/cloudflare/cloudflare-access-authentication-logs-api-phrasing-overlay/)
+- [Cloudflare Access Authenticator Device Aaguids Api Phrasing Overlay](https://apis.io/overlays/cloudflare/cloudflare-access-authenticator-device-aaguids-api-phrasing-overlay/)
+- [Cloudflare Access Bookmark Applications Deprecated Api Phrasing Overlay](https://apis.io/overlays/cloudflare/cloudflare-access-bookmark-applications-deprecated-api-phrasing-overlay/)
+- [Cloudflare Access Custom Pages Api Phrasing Overlay](https://apis.io/overlays/cloudflare/cloudflare-access-custom-pages-api-phrasing-overlay/)
+- [Cloudflare Access Groups Api Phrasing Overlay](https://apis.io/overlays/cloudflare/cloudflare-access-groups-api-phrasing-overlay/)
+- [Cloudflare Access Identity Providers Api Phrasing Overlay](https://apis.io/overlays/cloudflare/cloudflare-access-identity-providers-api-phrasing-overlay/)
+- [Cloudflare Access Idp Federation Grants Api Phrasing Overlay](https://apis.io/overlays/cloudflare/cloudflare-access-idp-federation-grants-api-phrasing-overlay/)
+- [Cloudflare Access Jit Request Logs Api Phrasing Overlay](https://apis.io/overlays/cloudflare/cloudflare-access-jit-request-logs-api-phrasing-overlay/)
+- [Cloudflare Access Key Configuration Api Phrasing Overlay](https://apis.io/overlays/cloudflare/cloudflare-access-key-configuration-api-phrasing-overlay/)
+- [Cloudflare Access Mtls Authentication Api Phrasing Overlay](https://apis.io/overlays/cloudflare/cloudflare-access-mtls-authentication-api-phrasing-overlay/)
+- [Cloudflare Access Policy Tester Api Phrasing Overlay](https://apis.io/overlays/cloudflare/cloudflare-access-policy-tester-api-phrasing-overlay/)
+- [Cloudflare Access Reusable Policies Api Phrasing Overlay](https://apis.io/overlays/cloudflare/cloudflare-access-reusable-policies-api-phrasing-overlay/)
+- [Cloudflare Access Saml Encryption Certificates Api Phrasing Overlay](https://apis.io/overlays/cloudflare/cloudflare-access-saml-encryption-certificates-api-phrasing-overlay/)
+- [Cloudflare Access Scim Update Logs Api Phrasing Overlay](https://apis.io/overlays/cloudflare/cloudflare-access-scim-update-logs-api-phrasing-overlay/)
+- [Cloudflare Access Service Tokens Api Phrasing Overlay](https://apis.io/overlays/cloudflare/cloudflare-access-service-tokens-api-phrasing-overlay/)
+- [Cloudflare Access Short Lived Certificate Cas Api Phrasing Overlay](https://apis.io/overlays/cloudflare/cloudflare-access-short-lived-certificate-cas-api-phrasing-overlay/)
+- [Cloudflare Access Tags Api Phrasing Overlay](https://apis.io/overlays/cloudflare/cloudflare-access-tags-api-phrasing-overlay/)
+- [Cloudflare Access User Populations Api Phrasing Overlay](https://apis.io/overlays/cloudflare/cloudflare-access-user-populations-api-phrasing-overlay/)
+- [Cloudflare Account Api Phrasing Overlay](https://apis.io/overlays/cloudflare/cloudflare-account-api-phrasing-overlay/)
+- [Cloudflare Account Billing Api Phrasing Overlay](https://apis.io/overlays/cloudflare/cloudflare-account-billing-api-phrasing-overlay/)
+- [Cloudflare Account Billing History Api Phrasing Overlay](https://apis.io/overlays/cloudflare/cloudflare-account-billing-history-api-phrasing-overlay/)
+- [Cloudflare Account Billing Profile Api Phrasing Overlay](https://apis.io/overlays/cloudflare/cloudflare-account-billing-profile-api-phrasing-overlay/)
+- [Cloudflare Account Entitlements Api Phrasing Overlay](https://apis.io/overlays/cloudflare/cloudflare-account-entitlements-api-phrasing-overlay/)
+- …and 594 more published on APIs.io
 
 #### Governance rules (4)
 
@@ -1018,6 +1041,12 @@ Authentication, trust centre, and vulnerability disclosure.
 - [Cloudflare Authentication](https://apis.io/security/cloudflare/cloudflare-authentication/)
 - [Cloudflare Domain Security](https://apis.io/security/cloudflare/cloudflare-domain-security/)
 - [Cloudflare Vulnerability Disclosure](https://apis.io/security/cloudflare/cloudflare-vulnerability-disclosure/)
+
+#### OAuth scopes (1)
+
+The permissions the API asks for.
+
+- [Cloudflare Scopes](https://apis.io/scopes/cloudflare/cloudflare-scopes/)
 
 #### Plans and pricing (1)
 
@@ -1051,6 +1080,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 - [Changelog](https://developers.cloudflare.com/changelog/)
 - [Blog](https://blog.cloudflare.com/)
 - [Security](https://blog.cloudflare.com/tag/security/)
+- [Trust centre](https://www.cloudflare.com/trust-hub/)
 - [Terms of service](https://www.cloudflare.com/terms/)
 - [Privacy policy](https://www.cloudflare.com/privacypolicy/)
 - [GitHub](https://github.com/cloudflare)
@@ -1058,18 +1088,18 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 80.6** — exemplar · rubric 0.25.0 · scored 2026-10-23
+**Kin Score 82.9** — exemplar · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
 | Discoverability | 73.3 |
-| Contract quality | 74.9 |
+| Contract quality | 82.1 |
 | Contract governance | 45.5 |
-| Operational transparency | 63.2 |
+| Operational transparency | 57.1 |
 | Developer ergonomics | 91.1 |
-| Access clarity | 76.3 |
+| Access clarity | 83.0 |
 
-**Agent readiness 69.6** — agent-native
+**Agent readiness 71.7** — agent-native
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -1080,12 +1110,12 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Auth Clarity | served (partial credit) |
 | Idempotency | verified |
 | Error Semantics | verified |
-| OpenAPI Examples | partial |
+| OpenAPI Examples | verified |
 | Rate Limit Signal | verified |
-| Event Surface Described | derived (partial credit) |
+| Event Surface Described | verified |
 | Agent Skills | derived (partial credit) |
 | Well Known Catalog | — |
-| Consent Identity | — |
+| Consent Identity | signal |
 | Agent Card | flavored (partial credit) |
 | Dry Run Mode | yes |
 | Delegated Identity | served (partial credit) |
@@ -1094,6 +1124,11 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Agentic Commerce | — |
 | Pagination Ratio | — |
 | Operation Distinctiveness | mostly (partial credit) |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | yes |
+| Unattended Agent Grants | na |
 
 **Regulatory alignment 28.2** — Horizontal (data, software, accessibility, platform)
 
